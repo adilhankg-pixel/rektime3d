@@ -21,7 +21,7 @@ jobs:
 
       - name: Extract Android project
         run: |
-          unzip -o rektime3d_android_apk_builder.zip -d /tmp/rektime
+          unzip -o rektime3d_android_apk_builder_NEW.zip -d /tmp/rektime
           cp -a /tmp/rektime/. .
 
                 cat > app/build.gradle <<'EOF'
